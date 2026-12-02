@@ -4,7 +4,9 @@
 
 For this project I picked IPL data from 2008 to 2019 because it is a large real dataset with a lot of things to explore. I wanted to see which teams did the best, if winning the toss really matters, which venues were used the most and who the top players were. It was also a good chance to practice cleaning messy data in Python.
 
-## Questions I wanted to answer
+## Requirements
+
+The project had to answer these questions using the IPL data:
 
 * How many matches were played each season?
 * Which team won the most and which team had the best win percentage?
@@ -20,11 +22,15 @@ I used the IPL Complete Dataset from Kaggle. It has two files:
 * **matches.csv** with details of 756 matches like teams, toss, venue, winner and player of the match
 * **deliveries.csv** with ball by ball data (179,078 rows) like batsman, bowler, runs and wickets
 
-## Tools used
+## Tools and technologies
 
-Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook (on Kaggle) and GitHub.
+* **Python** for the whole project
+* **pandas and NumPy** for cleaning and analysis
+* **Matplotlib and Seaborn** for the charts
+* **Jupyter Notebook on Kaggle** to write and run the code
+* **GitHub** to share the project
 
-## Steps I followed
+## Process
 
 **1. Looking at the data**
 
@@ -59,12 +65,24 @@ I made charts for each question and wrote what I found under each chart in the n
 
 Cleaning took more time than the actual analysis. Before I fixed the venue names, Eden Gardens was showing as the top venue, but after fixing them M Chinnaswamy Stadium came first. Small things like two spellings of the same stadium can change the result, so now I always check the text columns before grouping.
 
-## What I want to improve
+## Recommendations
 
-* Look at strike rate, average and economy instead of only total runs and wickets
+Based on what I found:
+
+* Teams should not depend too much on the toss. The toss winner won only 52.3% of the time, so the strength of the team matters a lot more.
+* Most teams choose to field first, but they should check how often chasing teams actually win at that venue before making it their default plan.
+* Win percentage is a fairer way to compare teams than total wins, because some teams played a lot fewer seasons.
+* When picking players, teams should look at strike rate and economy as well as total runs and wickets, because totals favour players who played for longer.
+
+## Future improvements
+
+Things I would like to add to this project:
+
+* Strike rate, batting average and bowling economy for the top players
 * Check if batting first or chasing wins more at each venue
 * Compare home and away win percentage
-* Do a statistical test for the toss result
+* Do a binomial test to check if 52.3% is really different from 50%
+* Compare the run rate in the powerplay, middle overs and death overs
 * Add data from 2020 onwards
 * Make a dashboard in Power BI or Tableau
 
