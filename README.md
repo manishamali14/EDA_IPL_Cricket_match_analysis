@@ -17,7 +17,7 @@ The project had to answer these questions using the IPL data:
 
 ## Dataset
 
-I used the IPL Complete Dataset from Kaggle. It has two files:
+I used the IPL Complete Dataset from Kaggle: [IPL Data on Kaggle](https://www.kaggle.com/datasets/nowke9/ipldata). It has two files:
 
 * **matches.csv** with details of 756 matches like teams, toss, venue, winner and player of the match
 * **deliveries.csv** with ball by ball data (179,078 rows) like batsman, bowler, runs and wickets
@@ -94,4 +94,4 @@ Install the libraries:
 pip install pandas numpy matplotlib seaborn jupyter
 ```
 
-Then open the notebook **EDA_IPL_Cricket_Match_Analysis**. I made it on Kaggle, so the file paths point to Kaggle. If you want to run it on your computer, download matches.csv and deliveries.csv from Kaggle and change the two paths in the first code cell.
+Then open the notebook **EDA_IPL_Cricket_Match_Analysis**. I made it on Kaggle, so the file paths point to Kaggle. If you want to run it on your computer, download matches.csv and deliveries.csv from [Kaggle](https://www.kaggle.com/datasets/nowke9/ipldata) (they are also in the `data` folder) and change the two paths in the first code cell.
